@@ -58,5 +58,5 @@ This is an independent academic project and is not affiliated with or endorsed b
 
 ## Declaration of AI use
 
-Generative AI assisted with report structuring, literature identification, coding, analytical interpretation, visualisation and language refinement. Data collection and manual annotation were undertaken by the author. AI-assisted outputs were subject to the author's review.
+Generative AI tools were used to support report structuring, literature identification, coding for data analysis, visualization/ image generation to establish concepts and language refinement. AI-assisted outputs were critically reviewed, and the author takes responsibility for the final analysis, interpretation, recommendations and academic integrity of the report.
 
